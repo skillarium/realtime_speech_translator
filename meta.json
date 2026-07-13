@@ -1,0 +1,19 @@
+{
+  "num": 28,
+  "title": "Real-time Speech Translator",
+  "concept": "STT/TTS pipeline idea",
+  "summary": "Beginner translator demo: type Malayalam/English phrases and map to simple translations.",
+  "kind": "translate",
+  "labels": [
+    "en",
+    "ml"
+  ],
+  "demo_map": {
+    "en": "English",
+    "ml": "Malayalam"
+  },
+  "range": [
+    1,
+    9
+  ]
+}
